@@ -732,6 +732,27 @@
       "research_question": "Can donor-retained capital meet community operating needs under variable net returns, adverse market conditions and external monetary policy exposure, compared with conventional investment alternatives?",
       "review_status": "Official abstract and non-technical summary reviewed; full technical paper and replication not assessed; working paper, not evidence of CTI effectiveness",
       "research_note": "research-notes/donor-retained-capital-community-directed-yield.md"
+    },
+    {
+      "id": "BLOOM-WHALE-2026",
+      "author": "Ant International / Bettr, DBS, Franklin Templeton",
+      "title": "Orchestrating the Future of Money: Interoperability Between Tokenised Money Market Funds and Tokenised Deposits",
+      "year": "2026",
+      "category": "Reference Architecture & Interoperability",
+      "type": "Industry technical white paper / BLOOM implementation case",
+      "region": "Singapore",
+      "url": "https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/bloom/bloom-industry-use-cases.pdf#page=1",
+      "summary": "White paper describes Whale Orchestration Protocol as a validation and relay mechanism, not an asset bridge, settlement layer or intermediary ledger. Pages 4–7 describe heterogeneous ledger interoperability, conditional delivery versus payment, synchronized settlement events, controlled state progression, reconciliation and programmable liens reserving deposits while ownership remains with the originating party. Page 8 diagrams subscription and redemption workflows. Existing asset-manager control is preserved.",
+      "cti_relevance": "Institutional comparator for coordination without consolidation, conditional execution and independent governance. Financial state validation differs from contextual real-world evidence and legitimate authority. Tests whether existing orchestration mechanisms could substitute for some CTI functions; consider validator governance, contestability, non-blockchain alternatives, and risks of conditional funding. Purpose-bound reservation is not legal validation of donor-retained charitable funding.",
+      "topics": [
+        "Conditional Capital Release",
+        "Donor-Retained Capital",
+        "Trust, Evidence & Verification",
+        "Governance & Community Autonomy",
+        "Tokenization & Capital Markets Infrastructure"
+      ],
+      "research_question": "Can independent community, institutional and financial infrastructures coordinate through validated state transitions without surrendering their respective governance authority or requiring a common underlying platform?",
+      "review_status": "Supplied 11-page white paper reviewed; MAS BLOOM use-case list corroborates project; URL points to official use-case index, not full white paper; independent performance, security and governance assessment outstanding"
     }
   ]
 }
