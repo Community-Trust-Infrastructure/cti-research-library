@@ -753,6 +753,138 @@
       ],
       "research_question": "Can independent community, institutional and financial infrastructures coordinate through validated state transitions without surrendering their respective governance authority or requiring a common underlying platform?",
       "review_status": "Supplied 11-page white paper reviewed; MAS BLOOM use-case list corroborates project; URL points to official use-case index, not full white paper; independent performance, security and governance assessment outstanding"
+    },
+    {
+      "id": "RMI-USDM1-SEC",
+      "author": "Republic of the Marshall Islands",
+      "title": "USDM1 Schedule B registration statement and prospectus",
+      "year": "2026",
+      "category": "Adoption, Usability & Financial Inclusion",
+      "type": "Primary legal disclosure",
+      "region": "Marshall Islands",
+      "url": "https://www.sec.gov/Archives/edgar/data/931488/000110465926130527/tm2611404d12_sb.htm",
+      "summary": "Contractual redemption, collateral, fees, intermediary dependencies and operating costs; registration is not endorsement.",
+      "cti_relevance": "Multi-source USDM1/ENRA case study: distinguish financial execution from household outcomes; compare alternative delivery channels and preserve competing evidence.",
+      "topics": [
+        "Humanitarian & Development Finance",
+        "Community Finance & Philanthropy",
+        "Canadian Policy & Monetary Sovereignty",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital"
+      ],
+      "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
+      "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
+      "research_note": "research-notes/marshall-islands-usdm1-enra.md"
+    },
+    {
+      "id": "RMI-USDM1-IMF25",
+      "author": "International Monetary Fund",
+      "title": "Marshall Islands: 2025 Article IV consultation — USDM1 assessment",
+      "year": "2025",
+      "category": "Adoption, Usability & Financial Inclusion",
+      "type": "Independent institutional assessment",
+      "region": "Marshall Islands",
+      "url": "https://www.elibrary.imf.org/view/journals/002/2025/321/article-A001-en.xml",
+      "summary": "Staff concerns about fiscal exposure, connectivity, adoption and supervisory capacity; preserve the government's contrasting rationale.",
+      "cti_relevance": "Multi-source USDM1/ENRA case study: distinguish financial execution from household outcomes; compare alternative delivery channels and preserve competing evidence.",
+      "topics": [
+        "Humanitarian & Development Finance",
+        "Community Finance & Philanthropy",
+        "Canadian Policy & Monetary Sovereignty",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital"
+      ],
+      "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
+      "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
+      "research_note": "research-notes/marshall-islands-usdm1-enra.md"
+    },
+    {
+      "id": "RMI-USDM1-RMI",
+      "author": "Republic of the Marshall Islands",
+      "title": "USDM1 white paper",
+      "year": "2026",
+      "category": "Adoption, Usability & Financial Inclusion",
+      "type": "Government implementation perspective",
+      "region": "Marshall Islands",
+      "url": "https://mof.gov.mh/usdm1-whitepaper/",
+      "summary": "Policy rationale and intended financial access benefits; issuer perspective rather than independent impact evidence.",
+      "cti_relevance": "Multi-source USDM1/ENRA case study: distinguish financial execution from household outcomes; compare alternative delivery channels and preserve competing evidence.",
+      "topics": [
+        "Humanitarian & Development Finance",
+        "Community Finance & Philanthropy",
+        "Canadian Policy & Monetary Sovereignty",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital"
+      ],
+      "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
+      "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
+      "research_note": "research-notes/marshall-islands-usdm1-enra.md"
+    },
+    {
+      "id": "RMI-USDM1-IMFTA",
+      "author": "International Monetary Fund",
+      "title": "Marshall Islands technical assistance report on payments and financial inclusion",
+      "year": "2026",
+      "category": "Adoption, Usability & Financial Inclusion",
+      "type": "Technical assistance assessment",
+      "region": "Marshall Islands",
+      "url": "https://www.elibrary.imf.org/view/journals/019/2026/048/article-A001-en.xml",
+      "summary": "Payment infrastructure, cash dependence and barriers to practical digital adoption.",
+      "cti_relevance": "Multi-source USDM1/ENRA case study: distinguish financial execution from household outcomes; compare alternative delivery channels and preserve competing evidence.",
+      "topics": [
+        "Humanitarian & Development Finance",
+        "Community Finance & Philanthropy",
+        "Canadian Policy & Monetary Sovereignty",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital"
+      ],
+      "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
+      "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
+      "research_note": "research-notes/marshall-islands-usdm1-enra.md"
+    },
+    {
+      "id": "RMI-USDM1-IMF26",
+      "author": "International Monetary Fund",
+      "title": "Marshall Islands: IMF staff concludes visit (September 2026)",
+      "year": "2026",
+      "category": "Adoption, Usability & Financial Inclusion",
+      "type": "Independent staff assessment",
+      "region": "Marshall Islands",
+      "url": "https://www.imf.org/en/news/articles/2026/09/17/pr26292-marshall-islands-imf-staff-concludes-visit",
+      "summary": "Updated perspective on uncertain inclusion and fiscal benefits.",
+      "cti_relevance": "Multi-source USDM1/ENRA case study: distinguish financial execution from household outcomes; compare alternative delivery channels and preserve competing evidence.",
+      "topics": [
+        "Humanitarian & Development Finance",
+        "Community Finance & Philanthropy",
+        "Canadian Policy & Monetary Sovereignty",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital"
+      ],
+      "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
+      "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
+      "research_note": "research-notes/marshall-islands-usdm1-enra.md"
+    },
+    {
+      "id": "RMI-USDM1-UNDP",
+      "author": "United Nations Development Programme",
+      "title": "Beyond Cash: What Universal Basic Income Means for Human Development in the Marshall Islands",
+      "year": "2026",
+      "category": "Adoption, Usability & Financial Inclusion",
+      "type": "Development analysis",
+      "region": "Marshall Islands",
+      "url": "https://www.undp.org/pacific/blog/beyond-cash-what-universal-basic-income-means-human-development-marshall-islands",
+      "summary": "Distinguishes payment delivery from effective access and human development outcomes.",
+      "cti_relevance": "Multi-source USDM1/ENRA case study: distinguish financial execution from household outcomes; compare alternative delivery channels and preserve competing evidence.",
+      "topics": [
+        "Humanitarian & Development Finance",
+        "Community Finance & Philanthropy",
+        "Canadian Policy & Monetary Sovereignty",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital"
+      ],
+      "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
+      "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
+      "research_note": "research-notes/marshall-islands-usdm1-enra.md"
     }
   ]
 }
