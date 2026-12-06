@@ -1,6 +1,6 @@
 {
   "version": "0.4.1",
-  "updated": "2026-11-24",
+  "updated": "2026-12-06",
   "note": "Research entries aligned to the 11-category CTI taxonomy. Original topic labels retained as secondary topics. Source metadata is not universally verified; review_status flags uncertainty. Four directory entries now link to analytical research notes; Canton/Broadridge has a separate working note pending source verification and a formal bibliography entry.",
   "resources": [
     {
@@ -885,6 +885,94 @@
       "research_question": "Does optional blockchain-based ENRA delivery improve household access, affordability, resilience and agency relative to cheque and bank deposit delivery, after accounting for the effect of the income transfer itself and all costs?",
       "review_status": "Catalogued from preceding CTI source review; not independently rechecked during this update; household causal impact unestablished",
       "research_note": "research-notes/marshall-islands-usdm1-enra.md"
+    },
+    {
+      "id": "HARVEY-MMF-LIQUIDITY-2026",
+      "author": "Harvey L. / Strategic Edge",
+      "title": "Tokenized Money Market Fund 24/7 Liquidity: Bank Pricing and Who Pays",
+      "url": "https://www.tokenizationinsight.com/post/tokenized-money-market-fund-24-7-liquidity",
+      "year": "2026",
+      "category": "Reference Architecture & Interoperability",
+      "type": "Industry commercial analysis",
+      "region": "International",
+      "summary": "Illustrative analysis of redemption financing, facility utilization, commitment fees, liquidity costs and allocation of financing costs. Modelled economics are not observed returns.",
+      "cti_relevance": "Institutional comparator, not validation of donor-retained capital. Distinguish transferability, redemption and usable liquidity; compare net community funding, total costs, capital risk, recourse and conventional alternatives.",
+      "topics": [
+        "Donor-Retained Capital",
+        "Trust, Evidence & Verification",
+        "Community Finance & Philanthropy",
+        "Adoption, Usability & Financial Inclusion",
+        "Risk, Recourse & Financial Protection"
+      ],
+      "research_question": "Can institutional capital management, liquidity and risk-protection mechanisms be adapted to sustainable community funding while preserving donor ownership, community autonomy and equitable allocation of value and risk?",
+      "review_status": "Catalogued from preceding public-source review; original pages not reopened during cataloguing; commercial models and outcomes not independently validated",
+      "research_note": "research-notes/donor-retained-capital-community-directed-yield.md"
+    },
+    {
+      "id": "HARVEY-STABLECOIN-TREASURY-2026",
+      "author": "Harvey L. / Strategic Edge",
+      "title": "Visa and Mastercard: Stablecoin Treasury Payments and Liquidity Economics",
+      "url": "https://www.tokenizationinsight.com/post/visa-and-mastercard-stablecoin-treasury-payments-and-liquidity-economics",
+      "year": "2026",
+      "category": "Stablecoins & Payment Infrastructure",
+      "type": "Industry commercial analysis",
+      "region": "International",
+      "summary": "Examines cross-border stablecoin payment economics, local currency liquidity, financing and allocation of revenue and risk. Illustrative transaction is not measured performance.",
+      "cti_relevance": "Institutional comparator, not validation of donor-retained capital. Distinguish transferability, redemption and usable liquidity; compare net community funding, total costs, capital risk, recourse and conventional alternatives.",
+      "topics": [
+        "Donor-Retained Capital",
+        "Trust, Evidence & Verification",
+        "Community Finance & Philanthropy",
+        "Adoption, Usability & Financial Inclusion",
+        "Risk, Recourse & Financial Protection"
+      ],
+      "research_question": "Can institutional capital management, liquidity and risk-protection mechanisms be adapted to sustainable community funding while preserving donor ownership, community autonomy and equitable allocation of value and risk?",
+      "review_status": "Catalogued from preceding public-source review; original pages not reopened during cataloguing; commercial models and outcomes not independently validated",
+      "research_note": "research-notes/donor-retained-capital-community-directed-yield.md"
+    },
+    {
+      "id": "HARVEY-MMF-CASH-2026",
+      "author": "Harvey L. / Tokenization Insight",
+      "title": "Tokenized Money Market Funds: From Crypto-Native Products to Institutional Cash Management",
+      "url": "https://www.tokenizationinsight.com/post/tokenized-money-market-funds-from-crypto-native-products-to-institutional-cash-management",
+      "year": "2026",
+      "category": "Reference Architecture & Interoperability",
+      "type": "Industry market analysis",
+      "region": "International",
+      "summary": "Discusses evolution toward institutional cash management and emerging investor groups including stablecoin issuers. Comparator for professionally managed investment infrastructure.",
+      "cti_relevance": "Institutional comparator, not validation of donor-retained capital. Distinguish transferability, redemption and usable liquidity; compare net community funding, total costs, capital risk, recourse and conventional alternatives.",
+      "topics": [
+        "Donor-Retained Capital",
+        "Trust, Evidence & Verification",
+        "Community Finance & Philanthropy",
+        "Adoption, Usability & Financial Inclusion",
+        "Risk, Recourse & Financial Protection"
+      ],
+      "research_question": "Can institutional capital management, liquidity and risk-protection mechanisms be adapted to sustainable community funding while preserving donor ownership, community autonomy and equitable allocation of value and risk?",
+      "review_status": "Catalogued from preceding public-source review; original pages not reopened during cataloguing; commercial models and outcomes not independently validated",
+      "research_note": "research-notes/donor-retained-capital-community-directed-yield.md"
+    },
+    {
+      "id": "SC-ANT-REDEMPTION-2026",
+      "author": "Standard Chartered",
+      "title": "Standard Chartered pilots redemption liquidity facility for Ant International’s investment in tokenised money market funds",
+      "url": "https://www.sc.com/En/press-release/standard-chartered-pilots-redemption-liquidity-facility-for-ant-internationals-investment-in-tokenised-money-market-funds/",
+      "year": "2026",
+      "category": "Reference Architecture & Interoperability",
+      "type": "Primary institutional pilot announcement",
+      "region": "International",
+      "summary": "Reported pilot provides financing ahead of underlying fund redemption settlement. Pricing, facility size and stressed performance not established in preceding review.",
+      "cti_relevance": "Institutional comparator, not validation of donor-retained capital. Distinguish transferability, redemption and usable liquidity; compare net community funding, total costs, capital risk, recourse and conventional alternatives.",
+      "topics": [
+        "Donor-Retained Capital",
+        "Trust, Evidence & Verification",
+        "Community Finance & Philanthropy",
+        "Adoption, Usability & Financial Inclusion",
+        "Risk, Recourse & Financial Protection"
+      ],
+      "research_question": "Can institutional capital management, liquidity and risk-protection mechanisms be adapted to sustainable community funding while preserving donor ownership, community autonomy and equitable allocation of value and risk?",
+      "review_status": "Catalogued from preceding public-source review; original pages not reopened during cataloguing; commercial models and outcomes not independently validated",
+      "research_note": "research-notes/donor-retained-capital-community-directed-yield.md"
     }
   ]
 }
