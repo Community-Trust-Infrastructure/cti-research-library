@@ -1,6 +1,6 @@
 {
   "version": "0.4.1",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "note": "Research entries aligned to the 11-category CTI taxonomy. Original topic labels retained as secondary topics. Source metadata is not universally verified; review_status flags uncertainty. Four directory entries now link to analytical research notes; Canton/Broadridge has a separate working note pending source verification and a formal bibliography entry.",
   "resources": [
     {
@@ -973,6 +973,86 @@
       "research_question": "Can institutional capital management, liquidity and risk-protection mechanisms be adapted to sustainable community funding while preserving donor ownership, community autonomy and equitable allocation of value and risk?",
       "review_status": "Catalogued from preceding public-source review; original pages not reopened during cataloguing; commercial models and outcomes not independently validated",
       "research_note": "research-notes/donor-retained-capital-community-directed-yield.md"
+    },
+    {
+      "id": "UNICEF-SCHWENK-2026",
+      "author": "Rudolf Schwenk",
+      "title": "Inside the world of blockchain for social good",
+      "url": "https://board.fastcompany.com/fast-company-executive-board/inside-the-world-of-blockchain-for-social-good/91643730/",
+      "year": "2026",
+      "category": "Reference Architecture & Interoperability",
+      "type": "Leadership commentary",
+      "region": "International",
+      "summary": "Describes UNICEF's portfolio and advocates combining humanitarian technology components.",
+      "cti_relevance": "Institutional strategy, not independent evidence of impact.",
+      "topics": [
+        "Trust, Evidence & Verification",
+        "Governance & Community Autonomy",
+        "Risk, Recourse & Financial Protection",
+        "Community Finance & Philanthropy"
+      ],
+      "review_status": "Primary publication reviewed 2026-12-08; no independent outcome validation or code audit",
+      "research_note": "research-notes/unicef-modular-trust-infrastructure.md"
+    },
+    {
+      "id": "UNICEF-KARMA-2026",
+      "author": "Gerben Kijne / UNICEF",
+      "title": "Transparent, efficient progress tracking with blockchain",
+      "url": "https://www.unicef.org/innovation/stories/transparent-efficient-progress-tracking-blockchain",
+      "year": "2026",
+      "category": "Trust, Evidence & Verification",
+      "type": "Primary institutional pilot announcement",
+      "region": "International",
+      "summary": "Seven startups in six countries; mentors and portfolio managers attest to milestones. Reporting efficiency and future funding prospects are evaluation objectives.",
+      "cti_relevance": "Compare verification authority, portable evidence and community agency; conditional payments not established.",
+      "topics": [
+        "Trust, Evidence & Verification",
+        "Governance & Community Autonomy",
+        "Risk, Recourse & Financial Protection",
+        "Community Finance & Philanthropy"
+      ],
+      "review_status": "Primary publication reviewed 2026-12-08; no independent outcome validation or code audit",
+      "research_note": "research-notes/unicef-modular-trust-infrastructure.md"
+    },
+    {
+      "id": "UNICEF-OUTLOOK-2026",
+      "author": "UNICEF Venture Fund",
+      "title": "Tech Outlook 2026: Blockchain Building Blocks for Scalable Impact",
+      "url": "https://www.unicefventurefund.org/story/tech-outlook-2026-blockchain-building-blocks-scalable-impact",
+      "year": "2026",
+      "category": "Reference Architecture & Interoperability",
+      "type": "Institutional strategy",
+      "region": "International",
+      "summary": "Explores modular infrastructure, milestone escrow, staking proceeds, oracle-triggered disbursement and AI-assisted allocation.",
+      "cti_relevance": "Compare donor-retained capital and community-directed yield; proposed combinations are not demonstrated outcomes.",
+      "topics": [
+        "Trust, Evidence & Verification",
+        "Governance & Community Autonomy",
+        "Risk, Recourse & Financial Protection",
+        "Community Finance & Philanthropy"
+      ],
+      "review_status": "Primary publication reviewed 2026-12-08; no independent outcome validation or code audit",
+      "research_note": "research-notes/unicef-modular-trust-infrastructure.md"
+    },
+    {
+      "id": "UNICEF-AIDLINK-2026",
+      "author": "UNICEF Venture Fund",
+      "title": "Insights on the stablecoin-based end-to-end cash transfer platform test",
+      "url": "https://www.unicefventurefund.org/story/insights-stablecoin-based-end-end-cash-transfer-platform-test",
+      "year": "2026",
+      "category": "Humanitarian & Development Finance",
+      "type": "Primary institutional proof-of-concept report",
+      "region": "Kenya",
+      "summary": "Facilitated Nairobi test: 49 recipients successfully converted 65 USDC each to local mobile money; operational and liquidity constraints documented.",
+      "cti_relevance": "Distinguish payment delivery from evidence validation and legitimate allocation authority; scale and comparative cost not established.",
+      "topics": [
+        "Trust, Evidence & Verification",
+        "Governance & Community Autonomy",
+        "Risk, Recourse & Financial Protection",
+        "Community Finance & Philanthropy"
+      ],
+      "review_status": "Primary publication reviewed 2026-12-08; no independent outcome validation or code audit",
+      "research_note": "research-notes/unicef-modular-trust-infrastructure.md"
     }
   ]
 }
