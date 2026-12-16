@@ -1,6 +1,6 @@
 {
   "version": "0.4.1",
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "note": "Research entries aligned to the 11-category CTI taxonomy. Original topic labels retained as secondary topics. Source metadata is not universally verified; review_status flags uncertainty. Four directory entries now link to analytical research notes; Canton/Broadridge has a separate working note pending source verification and a formal bibliography entry.",
   "resources": [
     {
@@ -1053,6 +1053,114 @@
       ],
       "review_status": "Primary publication reviewed 2026-12-08; no independent outcome validation or code audit",
       "research_note": "research-notes/unicef-modular-trust-infrastructure.md"
+    },
+    {
+      "id": "OPENAC-2026",
+      "author": "Eagen et al.",
+      "title": "OpenAC: Open Design for Transparent and Lightweight Anonymous Credentials",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/251",
+      "type": "Cryptographic preprint",
+      "category": "Trust, Evidence & Verification",
+      "region": "International",
+      "summary": "Transparent setup and selective disclosure; issuer identity visible and revocation external.",
+      "cti_relevance": "Candidate credential primitive; not evidence of community outcomes.",
+      "topics": [
+        "Privacy-Preserving Verification and Community Data Sovereignty",
+        "Governance & Community Autonomy"
+      ],
+      "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
+      "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
+    },
+    {
+      "id": "OPENAC-PLUS-2026",
+      "author": "Plasencia et al.",
+      "title": "OpenAC+: Generalized Predicates, Issuer Hiding and Revocation for Transparent Anonymous Credentials",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3256",
+      "type": "Cryptographic preprint",
+      "category": "Trust, Evidence & Verification",
+      "region": "International",
+      "summary": "Adds generalized predicates, issuer hiding and private revocation checks under registry and protocol assumptions.",
+      "cti_relevance": "Assess registry authority, accessibility, storage and recovery; no community field validation.",
+      "topics": [
+        "Privacy-Preserving Verification and Community Data Sovereignty",
+        "Governance & Community Autonomy"
+      ],
+      "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
+      "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
+    },
+    {
+      "id": "OPENAC-INSTITUTIONS-2026",
+      "author": "Ethereum Foundation",
+      "title": "OpenAC+ for Institutions",
+      "year": "2026",
+      "url": "https://publicsector.ethereum.foundation/articles/openac-plus-for-institutions/",
+      "type": "Institutional technical commentary",
+      "category": "Trust, Evidence & Verification",
+      "region": "International",
+      "summary": "Explores institutional applications of anonymous credentials.",
+      "cti_relevance": "Candidate enabling technology, not independent deployment evidence.",
+      "topics": [
+        "Privacy-Preserving Verification and Community Data Sovereignty",
+        "Governance & Community Autonomy"
+      ],
+      "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
+      "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
+    },
+    {
+      "id": "EFF-ZKP-2025",
+      "author": "Electronic Frontier Foundation",
+      "title": "Zero Knowledge Proofs Alone Are Not a Digital ID Solution to Protecting User Privacy",
+      "year": "2025",
+      "url": "https://www.eff.org/deeplinks/2025/07/zero-knowledge-proofs-alone-are-not-digital-id-solution-protecting-user-privacy",
+      "type": "Civil society policy commentary",
+      "category": "Trust, Evidence & Verification",
+      "region": "International",
+      "summary": "Cryptographic privacy alone cannot prevent excessive requests, surveillance or mandatory identification.",
+      "cti_relevance": "Motivates proportional verification and the working verification rebound hypothesis.",
+      "topics": [
+        "Privacy-Preserving Verification and Community Data Sovereignty",
+        "Governance & Community Autonomy"
+      ],
+      "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
+      "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
+    },
+    {
+      "id": "EFF-VERIFIER-2025",
+      "author": "Electronic Frontier Foundation",
+      "title": "Verifying Trust in Digital ID Is Still Incomplete",
+      "year": "2025",
+      "url": "https://www.eff.org/deeplinks/2025/09/verifying-trust-digital-id-still-incomplete",
+      "type": "Civil society policy commentary",
+      "category": "Trust, Evidence & Verification",
+      "region": "International",
+      "summary": "Examines verifier accountability and safeguards.",
+      "cti_relevance": "Supports reciprocal accountability and contestability as CTI design questions.",
+      "topics": [
+        "Privacy-Preserving Verification and Community Data Sovereignty",
+        "Governance & Community Autonomy"
+      ],
+      "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
+      "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
+    },
+    {
+      "id": "NO-PHONE-HOME",
+      "author": "No Phone Home coalition",
+      "title": "No Phone Home — Joint Statement",
+      "year": "",
+      "url": "https://nophonehome.com/",
+      "type": "Joint advocacy statement",
+      "category": "Trust, Evidence & Verification",
+      "region": "International",
+      "summary": "Opposes monitoring credential use through issuer callbacks.",
+      "cti_relevance": "Evaluate metadata leakage and surveillance beyond proof contents.",
+      "topics": [
+        "Privacy-Preserving Verification and Community Data Sovereignty",
+        "Governance & Community Autonomy"
+      ],
+      "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
+      "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
     }
   ]
 }
