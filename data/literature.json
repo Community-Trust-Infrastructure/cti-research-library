@@ -1,6 +1,6 @@
 {
   "version": "0.4.1",
-  "updated": "2026-12-16",
+  "updated": "2026-12-26",
   "note": "Research entries aligned to the 11-category CTI taxonomy. Original topic labels retained as secondary topics. Source metadata is not universally verified; review_status flags uncertainty. Four directory entries now link to analytical research notes; Canton/Broadridge has a separate working note pending source verification and a formal bibliography entry.",
   "resources": [
     {
@@ -30,9 +30,12 @@
       "region": "Global",
       "url": "https://ebizprd.worldbank.org/wfa/funds_chain_doc.html?pageAccess=ba",
       "summary": "Explores traceability and documentation of development funding through digital infrastructure.",
-      "cti_relevance": "A comparative example for evidence provenance, accountability and transparency in capital flows.",
+      "cti_relevance": "A comparative example for evidence provenance, accountability and transparency in capital flows. Related institutional development: WORLD-BANK-STABLECOIN-DISBURSEMENTS-2026 (17 November 2026); distinguish existing expenditure traceability from exploratory stablecoin settlement.",
       "review_status": "bibliographic review pending",
-      "topics": []
+      "topics": [
+        "FundsChain",
+        "Trust, Evidence & Verification"
+      ]
     },
     {
       "id": "cti-003",
@@ -135,9 +138,12 @@
       "region": "Global",
       "url": "https://ebizprd.worldbank.org/wfa/funds_chain_doc.html?pageAccess=ha",
       "summary": "Documentation related to the FundsChain initiative and its development-finance workflows.",
-      "cti_relevance": "Useful for comparing institutional evidence trails with community-generated signals and attestations.",
+      "cti_relevance": "Useful for comparing institutional evidence trails with community-generated signals and attestations. Related institutional development: WORLD-BANK-STABLECOIN-DISBURSEMENTS-2026 (17 November 2026); distinguish existing expenditure traceability from exploratory stablecoin settlement.",
       "review_status": "bibliographic review pending",
-      "topics": []
+      "topics": [
+        "FundsChain",
+        "Trust, Evidence & Verification"
+      ]
     },
     {
       "id": "cti-010",
@@ -149,9 +155,12 @@
       "region": "Global",
       "url": "https://ebizprd.worldbank.org/wfa/funds_chain_doc.html?pageAccess=ca",
       "summary": "Additional published documentation associated with the FundsChain initiative.",
-      "cti_relevance": "Provides implementation context for accountable capital distribution and reporting.",
+      "cti_relevance": "Provides implementation context for accountable capital distribution and reporting. Related institutional development: WORLD-BANK-STABLECOIN-DISBURSEMENTS-2026 (17 November 2026); distinguish existing expenditure traceability from exploratory stablecoin settlement.",
       "review_status": "bibliographic review pending",
-      "topics": []
+      "topics": [
+        "FundsChain",
+        "Trust, Evidence & Verification"
+      ]
     },
     {
       "id": "BIS-1377",
@@ -1161,6 +1170,29 @@
       ],
       "review_status": "Working literature annotation, 2026-12-16; no independent implementation validation",
       "research_note": "research-notes/privacy-preserving-verification-community-data-sovereignty.md"
+    },
+    {
+      "id": "WORLD-BANK-STABLECOIN-DISBURSEMENTS-2026",
+      "author": "World Bank Group",
+      "title": "World Bank Group Explores Regulated Stablecoins to Modernize Payments, Redirect Resources to Development Impact",
+      "year": "2026",
+      "publication_date": "2026-11-17",
+      "category": "Humanitarian & Development Finance",
+      "type": "Primary institutional announcement — exploratory initiative",
+      "region": "Global",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/world-bank-group-explores-regulated-stablecoins-to-modernize-payments-redirect-res",
+      "summary": "Exploration of regulated stablecoin disbursements with Citi and Circle alongside correspondent banking, building on but distinct from FundsChain. Reported FundsChain reach exceeds 350 projects across 96 countries; these are not stablecoin deployment figures. Potential savings and redirection to development are stated objectives, not demonstrated outcomes.",
+      "cti_relevance": "Extend existing FundsChain research (cti-002, cti-009, cti-010). Examine overlap with CTI before assuming a separate layer is necessary; distinguish payment traceability from local usability, community authority, evidence of outcomes and recourse. Compare end-to-end costs, FX, off-ramp access, loss allocation and actual distribution of savings against conventional banking.",
+      "topics": [
+        "FundsChain",
+        "Stablecoins & Payment Infrastructure",
+        "Trust, Evidence & Verification",
+        "Donor-Retained Capital",
+        "Adoption, Usability & Financial Inclusion",
+        "Risk, Recourse & Financial Protection"
+      ],
+      "research_question": "Can development finance become more efficient without centralizing decision-making, and do net savings translate into measurable community benefits?",
+      "review_status": "Catalogued from preceding announcement review and user-supplied URL; link not reopened during this update; deployment figures and outcomes not independently validated"
     }
   ]
 }
